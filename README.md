@@ -10,13 +10,15 @@ I build UI/API automation, connect tests to CI/CD, and investigate failures acro
 
 | Project | Engineering question | Inspect the proof |
 |---|---|---|
+| [AI Agent Reliability Lab](https://github.com/kilicerdal/agent-reliability-lab) | Does passing evidence between agents improve a diagnosis? | Agent evaluation, citation scoring, and operator approval. The [handoff comparison](https://kilicerdal.github.io/agent-reliability-lab/#evidence-handoff) reduced fresh reads from **16 to 13** but lost citation support and raised cost. The default stayed unchanged. |
+| [SettlementLab](https://github.com/kilicerdal/settlementlab) | Can settlement recover after a worker interruption? | Lease recovery, checker-approved compensation, and independent verification of the net-zero accounting result. [Recorded recovery walkthrough](https://github.com/kilicerdal/settlementlab#watch-the-incident-walkthrough). |
 | [Playwright AI Automation](https://github.com/kilicerdal/playwright-ai-automation) | Can a retry preserve one order and one inventory outcome? | TypeScript UI/API checks, PostgreSQL and an explicit offline CI workflow. The [dated local mutation release](https://github.com/kilicerdal/playwright-ai-automation/releases/tag/mutation-showcase-2026-11-17) detected **6/6 inventory and 6/6 pricing source mutations**; [follow a surviving mutation to a stronger assertion](https://github.com/kilicerdal/playwright-ai-automation/blob/main/docs/local-mutation-testing.md). |
-| [Healthcare Quality Platform](https://github.com/kilicerdal/ai-healthcare-quality-platform) | What if acknowledgement fails after a claim is stored? | API contracts, PostgreSQL persistence and simulated S3/SQS redelivery. [Recorded case](https://www.eai.engineering/engineering/claim-twice) · [Architecture and reproduction](https://github.com/kilicerdal/ai-healthcare-quality-platform#architecture). |
-| [SettlementLab](https://github.com/kilicerdal/settlementlab) | Who checks independent terms before value moves? | Matching, maker/checker review, shared balances and an independent collateral target. [Case study](https://www.eai.engineering/engineering/settlementlab) · [Atomic settlement decision](https://github.com/kilicerdal/settlementlab/blob/main/docs/decisions/001-atomic-settlement.md). |
 
 These are synthetic personal projects. Recorded defect campaigns demonstrate their stated cases, not exhaustive coverage or production banking/healthcare readiness. Moto simulates AWS; live model calls and AWS uploads remain disabled in the Playwright project. Its current offline CI results and historical local release results are separate records.
 
 ## More work
+
+- [Healthcare Quality Platform](https://github.com/kilicerdal/ai-healthcare-quality-platform) covers API contracts, PostgreSQL persistence, and simulated S3/SQS redelivery. [Recorded redelivery case](https://www.eai.engineering/engineering/claim-twice).
 
 - [Healthcare Quality Lab](https://github.com/kilicerdal/healthcare-quality-lab): independently checked AI expectations, payment concurrency and interrupted-worker recovery. [Recorded proof](https://github.com/kilicerdal/healthcare-quality-lab/blob/main/docs/V5.8_REPORT.md).
 - [eAI Engineering](https://github.com/kilicerdal/eai-engineering): deployed Next.js portfolio and learning application, with browser regression and read-only production monitoring. [Repository map](https://github.com/kilicerdal/eai-engineering/blob/main/docs/REPOSITORY_MAP.md).
