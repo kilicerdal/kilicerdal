@@ -20,7 +20,7 @@ These are synthetic personal projects. Recorded defect campaigns demonstrate the
 
 - [Healthcare Quality Platform](https://github.com/kilicerdal/ai-healthcare-quality-platform) covers API contracts, PostgreSQL persistence, and simulated S3/SQS redelivery. [Recorded redelivery case](https://www.eai.engineering/engineering/claim-twice).
 
-- [Healthcare Quality Lab](https://github.com/kilicerdal/healthcare-quality-lab): independently checked AI expectations, payment concurrency and interrupted-worker recovery. [Recorded proof](https://github.com/kilicerdal/healthcare-quality-lab/blob/main/docs/V5.8_REPORT.md).
+- [Healthcare Quality Lab](https://github.com/kilicerdal/healthcare-quality-lab): independently checked AI expectations, payment concurrency and interrupted-worker recovery. [Recorded V8.1 proof](https://github.com/kilicerdal/healthcare-quality-lab/blob/main/docs/V8.1_REPORT.md).
 - [eAI Engineering](https://github.com/kilicerdal/eai-engineering): deployed Next.js portfolio and learning application, with browser regression and read-only production monitoring. [Repository map](https://github.com/kilicerdal/eai-engineering/blob/main/docs/REPOSITORY_MAP.md).
 
 **Core skills:** Playwright, Selenium, Cypress · API/contract testing · Java, TypeScript, Python, SQL · GitHub Actions, Jenkins, GitLab CI/CD · AWS and AI-assisted quality engineering.
