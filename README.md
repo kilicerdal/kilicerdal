@@ -25,6 +25,16 @@ These are synthetic personal projects. Recorded defect campaigns demonstrate the
 
 **Core skills:** Playwright, Selenium, Cypress · API/contract testing · Java, TypeScript, Python, SQL · GitHub Actions, Jenkins, GitLab CI/CD · AWS and AI-assisted quality engineering.
 
+## Certifications
+
+- [GitHub Copilot](https://learn.microsoft.com/api/credentials/share/en-us/ErdalKilic-6392/58E656D6CF4F8138?sharingId=B0E5A6FADEDB3CE9)
+- [Claude Certified Developer – Foundations](https://www.credly.com/badges/44359084-d31b-48ef-a8ca-642c8ce9b2c3/linked_in_profile)
+- [ISTQB Testing with Generative AI (CT-GenAI)](https://atsqa.org/certified-testers/profile/6691150843b742b4930afc28c54fd6cd)
+- [ISTQB Certified Tester Foundation Level (CTFL)](https://atsqa.org/certified-testers/profile/6691150843b742b4930afc28c54fd6cd)
+- [AWS Certified Generative AI Developer – Professional](https://www.credly.com/badges/95d9660b-2e4f-4da3-84bc-5b56e6c972b3/linked_in_profile)
+- [AWS Certified Developer – Associate](https://www.credly.com/badges/d630017d-9502-4a2e-be8b-3d1b1865991d/linked_in_profile)
+- [AWS Certified Cloud Practitioner](https://www.credly.com/badges/22a1a2d0-e840-4ff4-9df0-d90a7f81ad50/linked_in_profile)
+
 I set the direction and priorities for this portfolio and use AI assistance for implementation, test development and documentation. Public source and dated verification records make the resulting work inspectable. Employer source code and confidential data are excluded.
 
 **For remote SDET / QA automation opportunities: [erdal@eai.engineering](mailto:erdal@eai.engineering).**
