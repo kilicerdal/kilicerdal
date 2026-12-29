@@ -18,6 +18,8 @@ These are synthetic personal projects. Recorded defect campaigns demonstrate the
 
 ## More work
 
+- [Release Intelligence](https://github.com/kilicerdal/release-intelligence) connects Java/JUnit changes to required tests, independent regression checks, and separate PR-head/merge-result evidence. [Take the five-minute release challenge](https://kilicerdal.github.io/release-intelligence/#case-review).
+
 - [Healthcare Quality Platform](https://github.com/kilicerdal/ai-healthcare-quality-platform) covers API contracts, PostgreSQL persistence, and simulated S3/SQS redelivery. [Recorded redelivery case](https://www.eai.engineering/engineering/claim-twice).
 
 - [Healthcare Quality Lab](https://github.com/kilicerdal/healthcare-quality-lab): independently checked AI expectations, payment concurrency and interrupted-worker recovery. [Current V9.3 engineering guide](https://github.com/kilicerdal/healthcare-quality-lab/blob/main/docs/V9.3_OPERATING_GUIDE.md) (model qualification remains pending).
